@@ -1,71 +1,168 @@
-[![Youtube][youtube-shield]][youtube-url]
-[![Facebook Page][facebook-shield]][facebook-url]
-[![Facebook Group][facebook-shield]][facebook-group-url]
-[![Instagram][instagram-shield]][instagram-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
+# 🐳 Dockerized React Quiz Application on AWS EC2
 
-<!-- PROJECT Title -->
-<br />
-<p align="center">
-  <h3 align="center"><a href="https://github.com/learnwithsumit/react-quiz">React Project Tutorial - Quiz Application with Firebase</a></h3>
+**Original React Quiz Application:** Created by **Learn with Sumit**
+This repository focuses on the **Dockerization, containerization, and cloud deployment** of the original project. The application source code belongs to the original author, while the DevOps implementation and deployment were completed by me as part of my learning journey.
 
-[![View on Youtube](http://img.youtube.com/vi/W3zMJxCUJAA/0.jpg)](https://youtu.be/W3zMJxCUJAA)
+---
+<img src="https://media.licdn.com/dms/image/v2/D4E22AQFtxNBlNXu0Dg/feedshare-image-high-res/B4EZqEEpNiKkAo-/0/1763152403211?e=1784160000&v=beta&t=NdL5U9JmkUd90Ww4J3jvNK8ILJbi_z1r_TBTdmgvdYI">
 
-<!-- TABLE OF CONTENTS -->
+## 📌 About the Project
 
-## Table of Contents
+This project demonstrates how to containerize an existing React application using Docker and deploy it on an AWS EC2 instance.
 
-- [How to run](#how-to-run)
-- [Contact](#contact)
+Instead of building the application from scratch, the focus of this repository is learning real-world DevOps practices including:
 
-<!-- HOW TO RUN -->
+* Dockerizing a React application
+* Multi-stage Docker builds
+* Production deployment using Nginx
+* Deploying containers on AWS EC2
+* Container networking and port mapping
+* Debugging deployment issues
 
-## How to run
+---
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🚀 My Contributions
 
-### Available Scripts
+This repository showcases my DevOps implementation on top of the original React Quiz application.
 
-In the project directory, you can run:
+### ✅ Docker
 
-#### `npm start`
+* Created Dockerfile for the React application
+* Implemented multi-stage Docker builds
+* Optimized production image size
+* Built production-ready Docker image
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### ✅ Nginx
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+* Configured Nginx to serve the production React build
+* Exposed application through the appropriate container ports
 
-#### `npm test`
+### ✅ AWS EC2 Deployment
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Launched an EC2 instance
+* Installed Docker
+* Built and deployed Docker containers
+* Configured networking and security groups
+* Verified production deployment
 
-#### `npm run build`
+### ✅ Troubleshooting
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+During deployment I learned how to debug:
 
-<!-- CONTACT -->
+* Docker build errors
+* Port mapping issues
+* Container networking
+* Image rebuilds
+* Production deployment problems
 
-## Contact
+---
 
-Sumit Saha - [sumit@learnwithsumit.com](mailto:sumit@learnwithsumit.com)
+## 🛠 Tech Stack
 
-Project Link: [https://github.com/learnwithsumit/react-quiz](https://github.com/learnwithsumit/react-quiz)
+* React.js
+* Docker
+* Nginx
+* AWS EC2
+* Linux (Ubuntu)
 
-Youtube Video Link: [https://lwsbd.link/rquiz](https://lwsbd.link/rquiz)
+---
 
-Youtube Channel: [https://youtube.com/LearnwithSumit](https://youtube.com/LearnwithSumit)
+## 📂 Project Structure
 
-<!-- MARKDOWN LINKS & IMAGES -->
+```text
+.
+├── Dockerfile
+├── package.json
+├── public/
+├── src/
+└── README.md
+```
 
-[youtube-shield]: https://img.shields.io/badge/-Youtube-black.svg?style=flat-square&logo=youtube&color=555&logoColor=white
-[youtube-url]: https://youtube.com/LearnwithSumit
-[facebook-shield]: https://img.shields.io/badge/-Facebook-black.svg?style=flat-square&logo=facebook&color=555&logoColor=white
-[facebook-url]: https://facebook.com/letslearnwithsumit
-[facebook-group-url]: https://facebook.com/groups/learnwithsumit
-[instagram-shield]: https://img.shields.io/badge/-Instagram-black.svg?style=flat-square&logo=instagram&color=555&logoColor=white
-[instagram-url]: https://instagram.com/learnwithsumit
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/company/learnwithsumit
+---
+
+# 🐳 Docker Commands
+
+## Build Image
+
+```bash
+docker build -t react-quiz .
+```
+
+## Run Container
+
+```bash
+docker run -d -p 3000:80 react-quiz
+```
+
+---
+
+## Run the Project Locally
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
+npm start
+```
+
+Open:
+
+```
+http://localhost:3000
+```
+
+---
+
+## Production Deployment
+
+The application was successfully deployed using:
+
+* Docker
+* Nginx
+* AWS EC2
+
+---
+
+## 📚 Key Learnings
+
+Through this project I gained hands-on experience with:
+
+* Writing production-ready Dockerfiles
+* Multi-stage Docker builds
+* Building optimized Docker images
+* Running containers
+* Port mapping
+* Serving React applications with Nginx
+* Deploying Docker applications on AWS EC2
+* Debugging real-world deployment issues
+
+---
+
+## 🙏 Original Project Credit
+
+The original React Quiz application was created by **Learn with Sumit**.
+
+Original Repository:
+https://github.com/learnwithsumit/react-quiz
+
+Original YouTube Tutorial:
+https://youtu.be/W3zMJxCUJAA
+
+This repository is intended for educational purposes and demonstrates my Docker and AWS deployment implementation on top of the original application.
+
+---
+
+## 👨‍💻 DevOps Implementation
+
+Dockerization, AWS deployment, Nginx configuration, and infrastructure setup by:
+
+**Shashank Kanade**
+
+GitHub: https://github.com/shashankkanade25
+
+LinkedIn: https://www.linkedin.com/in/shashank-kanade25
